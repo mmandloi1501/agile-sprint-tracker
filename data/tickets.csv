@@ -1,0 +1,157 @@
+ticket_id,sprint_id,sprint_name,issue_type,priority,story_points,assignee,epic,status,days_to_complete,is_blocked,created_date
+PROJ-001,1,Sprint 1,Story,High,2,Sarah O'Brien,User Authentication,Done,12.0,0,2024-01-01
+PROJ-002,1,Sprint 1,Bug,High,1,Arjun Patel,Data Pipeline,Done,1.0,0,2024-01-01
+PROJ-003,1,Sprint 1,Bug,Medium,3,Sarah O'Brien,Dashboard Redesign,Done,14.0,0,2024-01-01
+PROJ-004,1,Sprint 1,Bug,High,3,Sarah O'Brien,Reporting Module,In Progress,,0,2024-01-01
+PROJ-005,1,Sprint 1,Story,High,5,Conor Walsh,Reporting Module,Done,8.0,0,2024-01-01
+PROJ-006,1,Sprint 1,Story,Medium,2,Emily Chen,Data Pipeline,To Do,,0,2024-01-01
+PROJ-007,1,Sprint 1,Story,Low,5,James Murphy,Reporting Module,To Do,,0,2024-01-01
+PROJ-008,1,Sprint 1,Story,High,5,James Murphy,Data Pipeline,Done,11.0,0,2024-01-01
+PROJ-009,1,Sprint 1,Bug,Medium,5,Sarah O'Brien,Data Pipeline,Done,8.0,0,2024-01-01
+PROJ-010,1,Sprint 1,Bug,Low,2,James Murphy,User Authentication,To Do,,0,2024-01-01
+PROJ-011,1,Sprint 1,Task,High,3,Arjun Patel,API Integration,To Do,,0,2024-01-01
+PROJ-012,1,Sprint 1,Story,Medium,3,Emily Chen,Mobile App,Done,4.0,0,2024-01-01
+PROJ-013,1,Sprint 1,Story,Medium,3,Conor Walsh,User Authentication,Done,3.0,0,2024-01-01
+PROJ-014,1,Sprint 1,Task,Medium,8,Sarah O'Brien,User Authentication,To Do,,0,2024-01-01
+PROJ-015,1,Sprint 1,Story,Medium,3,Priya Sharma,User Authentication,Blocked,,1,2024-01-01
+PROJ-016,1,Sprint 1,Bug,Medium,2,Conor Walsh,API Integration,To Do,,0,2024-01-01
+PROJ-017,1,Sprint 1,Story,Low,3,Emily Chen,Mobile App,Done,9.0,0,2024-01-01
+PROJ-018,1,Sprint 1,Task,Low,8,James Murphy,API Integration,In Progress,,0,2024-01-01
+PROJ-019,1,Sprint 1,Task,Low,3,Conor Walsh,User Authentication,In Progress,,0,2024-01-01
+PROJ-020,1,Sprint 1,Task,High,8,James Murphy,User Authentication,Done,10.0,1,2024-01-01
+PROJ-021,1,Sprint 1,Task,Medium,5,Conor Walsh,Dashboard Redesign,Done,8.0,1,2024-01-01
+PROJ-022,1,Sprint 1,Story,Low,8,Priya Sharma,Data Pipeline,To Do,,0,2024-01-01
+PROJ-023,1,Sprint 1,Story,Medium,3,Emily Chen,Dashboard Redesign,Done,9.0,0,2024-01-01
+PROJ-024,1,Sprint 1,Story,Medium,3,Conor Walsh,Data Pipeline,Done,1.0,0,2024-01-01
+PROJ-025,1,Sprint 1,Story,Low,1,Arjun Patel,Reporting Module,Done,4.0,0,2024-01-01
+PROJ-026,2,Sprint 2,Story,Medium,8,Conor Walsh,Dashboard Redesign,Done,8.0,0,2024-01-15
+PROJ-027,2,Sprint 2,Story,Medium,5,James Murphy,Data Pipeline,Done,12.0,0,2024-01-15
+PROJ-028,2,Sprint 2,Sub-task,Medium,1,Priya Sharma,Dashboard Redesign,To Do,,0,2024-01-15
+PROJ-029,2,Sprint 2,Story,High,3,Priya Sharma,Reporting Module,Done,14.0,1,2024-01-15
+PROJ-030,2,Sprint 2,Task,High,8,Arjun Patel,User Authentication,Blocked,,1,2024-01-15
+PROJ-031,2,Sprint 2,Sub-task,High,8,Sarah O'Brien,User Authentication,Done,4.0,0,2024-01-15
+PROJ-032,2,Sprint 2,Story,High,1,Priya Sharma,Reporting Module,In Progress,,0,2024-01-15
+PROJ-033,2,Sprint 2,Bug,Medium,5,Conor Walsh,User Authentication,Done,4.0,0,2024-01-15
+PROJ-034,2,Sprint 2,Bug,Medium,3,Emily Chen,Mobile App,Done,8.0,0,2024-01-15
+PROJ-035,2,Sprint 2,Story,Low,13,Arjun Patel,Dashboard Redesign,Done,2.0,0,2024-01-15
+PROJ-036,2,Sprint 2,Story,High,8,Conor Walsh,Data Pipeline,Done,10.0,0,2024-01-15
+PROJ-037,2,Sprint 2,Bug,High,3,James Murphy,Dashboard Redesign,Done,4.0,0,2024-01-15
+PROJ-038,2,Sprint 2,Bug,Low,2,James Murphy,Mobile App,To Do,,0,2024-01-15
+PROJ-039,2,Sprint 2,Sub-task,Medium,13,Arjun Patel,User Authentication,Done,3.0,1,2024-01-15
+PROJ-040,2,Sprint 2,Task,Medium,3,Sarah O'Brien,Data Pipeline,Done,5.0,0,2024-01-15
+PROJ-041,2,Sprint 2,Bug,High,5,Conor Walsh,User Authentication,Done,3.0,0,2024-01-15
+PROJ-042,2,Sprint 2,Task,Medium,2,James Murphy,Data Pipeline,In Progress,,0,2024-01-15
+PROJ-043,2,Sprint 2,Task,Low,3,James Murphy,Reporting Module,To Do,,0,2024-01-15
+PROJ-044,3,Sprint 3,Story,Low,5,Emily Chen,Reporting Module,Done,8.0,0,2024-01-29
+PROJ-045,3,Sprint 3,Bug,Low,2,Emily Chen,Mobile App,In Progress,,0,2024-01-29
+PROJ-046,3,Sprint 3,Bug,Medium,3,Arjun Patel,User Authentication,To Do,,0,2024-01-29
+PROJ-047,3,Sprint 3,Task,Medium,2,Sarah O'Brien,Reporting Module,Done,9.0,0,2024-01-29
+PROJ-048,3,Sprint 3,Sub-task,Low,5,Sarah O'Brien,Dashboard Redesign,Blocked,,1,2024-01-29
+PROJ-049,3,Sprint 3,Task,Low,1,Emily Chen,Data Pipeline,To Do,,0,2024-01-29
+PROJ-050,3,Sprint 3,Task,High,5,James Murphy,Reporting Module,Done,7.0,0,2024-01-29
+PROJ-051,3,Sprint 3,Story,Medium,5,Priya Sharma,Dashboard Redesign,To Do,,0,2024-01-29
+PROJ-052,3,Sprint 3,Story,High,2,James Murphy,Data Pipeline,Done,13.0,0,2024-01-29
+PROJ-053,3,Sprint 3,Bug,Medium,5,Conor Walsh,API Integration,Done,5.0,0,2024-01-29
+PROJ-054,3,Sprint 3,Story,Medium,3,James Murphy,User Authentication,Done,10.0,1,2024-01-29
+PROJ-055,3,Sprint 3,Story,High,3,James Murphy,Mobile App,Done,9.0,1,2024-01-29
+PROJ-056,3,Sprint 3,Bug,Medium,8,Emily Chen,API Integration,Done,2.0,1,2024-01-29
+PROJ-057,3,Sprint 3,Bug,Medium,5,Arjun Patel,API Integration,Done,5.0,0,2024-01-29
+PROJ-058,3,Sprint 3,Story,High,2,Sarah O'Brien,Dashboard Redesign,Done,7.0,0,2024-01-29
+PROJ-059,3,Sprint 3,Bug,Low,3,Conor Walsh,Mobile App,Done,4.0,0,2024-01-29
+PROJ-060,3,Sprint 3,Bug,Medium,3,Priya Sharma,Data Pipeline,Done,8.0,0,2024-01-29
+PROJ-061,3,Sprint 3,Story,Medium,1,Conor Walsh,Dashboard Redesign,In Progress,,0,2024-01-29
+PROJ-062,3,Sprint 3,Bug,High,2,Sarah O'Brien,User Authentication,Done,8.0,0,2024-01-29
+PROJ-063,4,Sprint 4,Task,Medium,3,Emily Chen,Data Pipeline,Done,4.0,0,2024-02-12
+PROJ-064,4,Sprint 4,Story,Medium,5,Arjun Patel,Mobile App,Done,13.0,1,2024-02-12
+PROJ-065,4,Sprint 4,Story,Medium,3,Arjun Patel,Mobile App,To Do,,0,2024-02-12
+PROJ-066,4,Sprint 4,Bug,Medium,13,Priya Sharma,Mobile App,In Progress,,0,2024-02-12
+PROJ-067,4,Sprint 4,Story,Medium,2,Priya Sharma,API Integration,To Do,,0,2024-02-12
+PROJ-068,4,Sprint 4,Task,High,3,Emily Chen,API Integration,Done,12.0,0,2024-02-12
+PROJ-069,4,Sprint 4,Story,High,8,Arjun Patel,Dashboard Redesign,Done,12.0,0,2024-02-12
+PROJ-070,4,Sprint 4,Story,Medium,3,Conor Walsh,Mobile App,Done,14.0,0,2024-02-12
+PROJ-071,4,Sprint 4,Task,Medium,1,Conor Walsh,Reporting Module,Done,6.0,0,2024-02-12
+PROJ-072,4,Sprint 4,Task,Medium,13,Priya Sharma,Dashboard Redesign,In Progress,,0,2024-02-12
+PROJ-073,4,Sprint 4,Story,High,2,Priya Sharma,Data Pipeline,Done,11.0,0,2024-02-12
+PROJ-074,4,Sprint 4,Story,Low,3,Sarah O'Brien,Mobile App,In Progress,,1,2024-02-12
+PROJ-075,4,Sprint 4,Bug,Medium,1,Emily Chen,API Integration,To Do,,0,2024-02-12
+PROJ-076,4,Sprint 4,Story,Medium,2,James Murphy,Reporting Module,To Do,,0,2024-02-12
+PROJ-077,4,Sprint 4,Story,Medium,1,Arjun Patel,User Authentication,Done,6.0,0,2024-02-12
+PROJ-078,4,Sprint 4,Task,Low,5,Arjun Patel,Dashboard Redesign,Done,1.0,0,2024-02-12
+PROJ-079,4,Sprint 4,Story,Low,5,Conor Walsh,Dashboard Redesign,Done,5.0,0,2024-02-12
+PROJ-080,4,Sprint 4,Bug,High,13,Emily Chen,User Authentication,In Progress,,1,2024-02-12
+PROJ-081,4,Sprint 4,Bug,Medium,8,Conor Walsh,Reporting Module,Blocked,,1,2024-02-12
+PROJ-082,4,Sprint 4,Task,Medium,2,Conor Walsh,API Integration,In Progress,,0,2024-02-12
+PROJ-083,4,Sprint 4,Task,Medium,5,Arjun Patel,Reporting Module,Done,1.0,0,2024-02-12
+PROJ-084,4,Sprint 4,Bug,Medium,1,Emily Chen,User Authentication,To Do,,0,2024-02-12
+PROJ-085,5,Sprint 5,Bug,High,5,Emily Chen,API Integration,Done,9.0,1,2024-02-26
+PROJ-086,5,Sprint 5,Bug,Medium,8,Priya Sharma,API Integration,To Do,,0,2024-02-26
+PROJ-087,5,Sprint 5,Task,High,5,Arjun Patel,Mobile App,Done,13.0,0,2024-02-26
+PROJ-088,5,Sprint 5,Bug,Low,3,Priya Sharma,API Integration,Done,4.0,0,2024-02-26
+PROJ-089,5,Sprint 5,Story,Low,8,Emily Chen,Dashboard Redesign,In Progress,,0,2024-02-26
+PROJ-090,5,Sprint 5,Story,Medium,5,Priya Sharma,Reporting Module,Done,8.0,0,2024-02-26
+PROJ-091,5,Sprint 5,Story,High,1,James Murphy,API Integration,Done,5.0,0,2024-02-26
+PROJ-092,5,Sprint 5,Story,Low,3,Priya Sharma,Reporting Module,In Progress,,0,2024-02-26
+PROJ-093,5,Sprint 5,Story,Medium,2,Arjun Patel,Data Pipeline,Done,12.0,0,2024-02-26
+PROJ-094,5,Sprint 5,Story,High,2,Priya Sharma,API Integration,Done,13.0,0,2024-02-26
+PROJ-095,5,Sprint 5,Sub-task,High,5,James Murphy,Dashboard Redesign,Done,1.0,0,2024-02-26
+PROJ-096,5,Sprint 5,Story,High,13,Conor Walsh,Reporting Module,To Do,,0,2024-02-26
+PROJ-097,5,Sprint 5,Story,Medium,1,James Murphy,API Integration,Done,3.0,1,2024-02-26
+PROJ-098,5,Sprint 5,Task,Medium,3,Arjun Patel,Dashboard Redesign,Done,11.0,0,2024-02-26
+PROJ-099,5,Sprint 5,Story,High,3,James Murphy,Mobile App,Done,9.0,0,2024-02-26
+PROJ-100,5,Sprint 5,Bug,Medium,5,Conor Walsh,Mobile App,To Do,,0,2024-02-26
+PROJ-101,5,Sprint 5,Sub-task,High,3,Conor Walsh,User Authentication,Blocked,,1,2024-02-26
+PROJ-102,5,Sprint 5,Task,High,2,Sarah O'Brien,User Authentication,Done,4.0,0,2024-02-26
+PROJ-103,5,Sprint 5,Story,Medium,3,Emily Chen,API Integration,Done,4.0,0,2024-02-26
+PROJ-104,5,Sprint 5,Task,High,3,Emily Chen,Data Pipeline,Done,13.0,0,2024-02-26
+PROJ-105,5,Sprint 5,Task,Medium,2,Arjun Patel,Dashboard Redesign,In Progress,,1,2024-02-26
+PROJ-106,6,Sprint 6,Story,Low,3,Emily Chen,Reporting Module,To Do,,0,2024-03-11
+PROJ-107,6,Sprint 6,Bug,Medium,5,James Murphy,Reporting Module,Done,2.0,0,2024-03-11
+PROJ-108,6,Sprint 6,Task,High,5,Arjun Patel,Mobile App,Blocked,,1,2024-03-11
+PROJ-109,6,Sprint 6,Bug,Low,1,Emily Chen,Dashboard Redesign,In Progress,,0,2024-03-11
+PROJ-110,6,Sprint 6,Story,High,5,James Murphy,User Authentication,Done,11.0,0,2024-03-11
+PROJ-111,6,Sprint 6,Story,Medium,3,James Murphy,Data Pipeline,To Do,,0,2024-03-11
+PROJ-112,6,Sprint 6,Story,Low,5,Priya Sharma,API Integration,In Progress,,0,2024-03-11
+PROJ-113,6,Sprint 6,Story,Low,2,Priya Sharma,Mobile App,To Do,,0,2024-03-11
+PROJ-114,6,Sprint 6,Story,Medium,1,Conor Walsh,User Authentication,To Do,,0,2024-03-11
+PROJ-115,6,Sprint 6,Story,Medium,3,James Murphy,Data Pipeline,In Progress,,0,2024-03-11
+PROJ-116,6,Sprint 6,Bug,Medium,2,Sarah O'Brien,User Authentication,Done,7.0,0,2024-03-11
+PROJ-117,6,Sprint 6,Story,Medium,2,Sarah O'Brien,API Integration,In Progress,,0,2024-03-11
+PROJ-118,6,Sprint 6,Story,High,3,Priya Sharma,Mobile App,Done,7.0,0,2024-03-11
+PROJ-119,6,Sprint 6,Bug,High,8,Arjun Patel,Mobile App,In Progress,,0,2024-03-11
+PROJ-120,6,Sprint 6,Story,High,1,Emily Chen,Dashboard Redesign,Done,11.0,0,2024-03-11
+PROJ-121,6,Sprint 6,Story,Medium,3,James Murphy,Dashboard Redesign,Done,8.0,1,2024-03-11
+PROJ-122,7,Sprint 7,Story,High,8,Priya Sharma,Reporting Module,In Progress,,0,2024-03-25
+PROJ-123,7,Sprint 7,Story,Low,5,Emily Chen,Mobile App,Done,1.0,0,2024-03-25
+PROJ-124,7,Sprint 7,Story,High,2,Priya Sharma,Dashboard Redesign,To Do,,0,2024-03-25
+PROJ-125,7,Sprint 7,Story,High,5,Sarah O'Brien,Mobile App,In Progress,,0,2024-03-25
+PROJ-126,7,Sprint 7,Bug,Low,5,James Murphy,API Integration,To Do,,0,2024-03-25
+PROJ-127,7,Sprint 7,Bug,Low,8,Priya Sharma,Data Pipeline,Done,2.0,0,2024-03-25
+PROJ-128,7,Sprint 7,Task,High,13,Emily Chen,Data Pipeline,Blocked,,1,2024-03-25
+PROJ-129,7,Sprint 7,Task,Medium,2,Sarah O'Brien,User Authentication,To Do,,0,2024-03-25
+PROJ-130,7,Sprint 7,Story,High,3,Sarah O'Brien,Dashboard Redesign,Done,11.0,0,2024-03-25
+PROJ-131,7,Sprint 7,Story,Medium,5,Priya Sharma,Reporting Module,Done,10.0,0,2024-03-25
+PROJ-132,7,Sprint 7,Bug,High,3,Emily Chen,Data Pipeline,In Progress,,1,2024-03-25
+PROJ-133,7,Sprint 7,Bug,Low,1,James Murphy,Reporting Module,Done,7.0,0,2024-03-25
+PROJ-134,7,Sprint 7,Task,Low,2,Priya Sharma,Mobile App,Done,7.0,0,2024-03-25
+PROJ-135,7,Sprint 7,Story,Low,5,Arjun Patel,Mobile App,To Do,,0,2024-03-25
+PROJ-136,7,Sprint 7,Task,Low,5,Arjun Patel,API Integration,To Do,,0,2024-03-25
+PROJ-137,7,Sprint 7,Task,High,2,James Murphy,Data Pipeline,Done,5.0,0,2024-03-25
+PROJ-138,7,Sprint 7,Task,Medium,5,Sarah O'Brien,API Integration,To Do,,0,2024-03-25
+PROJ-139,7,Sprint 7,Task,Medium,1,James Murphy,Reporting Module,Done,5.0,0,2024-03-25
+PROJ-140,8,Sprint 8,Story,Medium,3,James Murphy,API Integration,To Do,,0,2024-04-08
+PROJ-141,8,Sprint 8,Task,Medium,8,James Murphy,User Authentication,Done,2.0,0,2024-04-08
+PROJ-142,8,Sprint 8,Story,Medium,13,Emily Chen,Mobile App,Blocked,,1,2024-04-08
+PROJ-143,8,Sprint 8,Story,High,5,Arjun Patel,Data Pipeline,Done,6.0,0,2024-04-08
+PROJ-144,8,Sprint 8,Story,Low,3,Emily Chen,Mobile App,Done,4.0,0,2024-04-08
+PROJ-145,8,Sprint 8,Task,High,3,Conor Walsh,Data Pipeline,Done,14.0,0,2024-04-08
+PROJ-146,8,Sprint 8,Story,High,3,Sarah O'Brien,Dashboard Redesign,Done,8.0,0,2024-04-08
+PROJ-147,8,Sprint 8,Task,Medium,2,Priya Sharma,Mobile App,To Do,,0,2024-04-08
+PROJ-148,8,Sprint 8,Story,Low,5,Sarah O'Brien,Mobile App,To Do,,0,2024-04-08
+PROJ-149,8,Sprint 8,Story,Medium,13,Arjun Patel,API Integration,Done,8.0,1,2024-04-08
+PROJ-150,8,Sprint 8,Story,Low,5,Conor Walsh,API Integration,To Do,,0,2024-04-08
+PROJ-151,8,Sprint 8,Story,High,2,Priya Sharma,User Authentication,Done,11.0,0,2024-04-08
+PROJ-152,8,Sprint 8,Story,Medium,3,Sarah O'Brien,Dashboard Redesign,Done,14.0,0,2024-04-08
+PROJ-153,8,Sprint 8,Bug,Medium,5,Sarah O'Brien,Dashboard Redesign,Done,10.0,0,2024-04-08
+PROJ-154,8,Sprint 8,Sub-task,High,3,Sarah O'Brien,API Integration,To Do,,0,2024-04-08
+PROJ-155,8,Sprint 8,Task,High,2,James Murphy,Mobile App,Done,3.0,0,2024-04-08
+PROJ-156,8,Sprint 8,Story,Medium,1,Priya Sharma,Mobile App,To Do,,0,2024-04-08
